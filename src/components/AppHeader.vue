@@ -33,10 +33,3 @@ const store = useProductStore();
     </div>
   </nav>
 </template>
-
-<style scoped>
-.router-link-active {
-  color: #fff !important;
-  font-weight: bold;
-}
-</style>

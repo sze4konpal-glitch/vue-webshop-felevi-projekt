@@ -46,16 +46,3 @@ const handleAddToCart = () => {
   </div>
 </template>
 
-<style scoped>
-.card { transition: transform 0.2s; }
-.card:hover { transform: translateY(-5px); }
-.animate-fade {
-  animation: fadeInOut 2s forwards;
-}
-@keyframes fadeInOut {
-  0% { opacity: 0; }
-  20% { opacity: 1; }
-  80% { opacity: 1; }
-  100% { opacity: 0; }
-}
-</style>
